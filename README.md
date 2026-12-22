@@ -1,17 +1,7 @@
-# Portfólio de Andre
+# Vértice — site comercial
 
-Portfólio pessoal de Andre, criado para apresentar projetos digitais em uma estante interativa de livros. O site inclui um retrato interativo, navegação em inglês, português e espanhol e links de contato por WhatsApp e e-mail.
+Site comercial da Vértice, construído sobre o portfólio de André. Apresenta soluções digitais, projetos em destaque, uma estante interativa e um formulário que prepara uma mensagem para o WhatsApp.
 
-A estante consulta os repositórios públicos do GitHub, exclui nomes que contenham `app` e apresenta projetos selecionados em destaque. Projetos sem repositório público também podem ser cadastrados manualmente em `fitas.html`.
+Abra `index.html` no navegador ou execute `python -m http.server` nesta pasta. A estante consulta repositórios públicos do GitHub e depende da API do GitHub. Projetos privados exibem apenas as informações autorizadas.
 
-## Executar localmente
-
-Abra `index.html` em um navegador. A consulta aos projetos requer acesso à internet e pode estar sujeita aos limites da API pública do GitHub. Para servir os arquivos localmente, execute `python -m http.server` nesta pasta.
-
-## Arquivos
-
-- `index.html`: apresentação, idiomas e contato.
-- `fitas.html`: estante interativa e integração com GitHub.
-- `adriano-3d.png`: retrato estilizado usado na página inicial.
-
-O portfólio é um site estático, sem dependências de compilação ou credenciais no navegador.
+A marca em texto é provisória. Imagens de projetos privados, perfil de Instagram e domínio próprio dependem de informações futuras.
