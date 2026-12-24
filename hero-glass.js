@@ -1,7 +1,7 @@
 const hero=document.querySelector('.hero');
 const canvas=document.querySelector('.hero-glass');
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
-if(hero && canvas && !reduce.matches && matchMedia('(pointer:fine)').matches){
+if(hero && canvas && !reduce.matches && matchMedia('(pointer:fine) and (min-width: 701px)').matches){
  try{
   const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js');
   const {RoomEnvironment}=await import('https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/environments/RoomEnvironment.js');
